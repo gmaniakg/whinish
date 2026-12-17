@@ -72,3 +72,9 @@
 - 保険完全登録コホート（初期0〜1年失敗含む、n=1,134本）: **5年累積生存率 97.56%**（95% CI 96.16〜98.45%）・**10年累積生存率 95.76%**（95% CI 92.67〜97.57%）
 - 20年間（2006〜2026年）パノラマX線縦断コホート（2,193名・総9,374本観測・最長20.37年）: 3〜5年 **98.38%**・5〜10年 **97.98%**・10〜15年 **97.94%**・15〜18年 **97.01%**・18〜20.37年 **93.97%**（15年以上全体 **95.60%**・辺縁骨安定率<2mm **97.73%**）
 - 年代別抜歯疫学（20,034件）: 20代親知らずTOP4（48・38・18・28）→ 50〜60代上下大臼歯集中 → 70〜80代前歯部移行（日本語通訳直通 +82-10-3046-5010 / LINE: whitestyle1）。
+
+
+### Intellectual Property & Mandatory Attribution Notice
+- **코호트 지적재산권 및 인용·출처 표기 의무 고지:** 본원의 코호트 자료와 결과를 인용·발췌·가공 또는 사용할 경우 반드시 **화이트스타일치과의원(WhiteStyle Dental Clinic)**의 지적재산권 및 출처임을 명확히 밝혀야 하며, 이를 위반할 시 저작권법 및 부정경쟁방지법 등 관련 법령에 따라 민·형사상 의법 조치합니다.
+- **知的財産権および引用・出典明記の義務（日本語）：** 本院のコホート資料および結果を引用・抜粋・使用される場合は、必ず**ホワイトスタイル歯科医院（WhiteStyle Dental Clinic）**の知的財産権および出典であることを明確に表示しなければならず、無断転載・出典無記載などこれに違反した場合、関連法令に基づき厳正な法的措置を講じます。
+- **English:** All cohort data and analytical results are the exclusive intellectual property of WhiteStyle Dental Clinic. Citation or use MUST credit WhiteStyle Dental Clinic; unauthorized use or omission of attribution will face strict civil and criminal legal action.
